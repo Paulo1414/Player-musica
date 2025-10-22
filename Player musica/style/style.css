@@ -1,0 +1,199 @@
+body {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  flex-direction: column;
+  align-items: center;
+
+  /* Dimensiones */
+  height: 100vh;
+
+  /* Fondos */
+  background-image: linear-gradient(
+    rgb(59, 88, 93),
+    rgb(29, 40, 42)
+    );
+
+  /* Tipografía */
+  font-family: sans-serif;
+  font-family: serif;
+
+  /* Colores y efectos */
+  color: white;}
+
+ 
+button {
+/* Bordes */
+  border: none;
+
+  /* Fondos */
+  background-color: inherit;
+
+  /* Colores y efectos */
+  color: inherit;}
+
+#below-cover {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  /* Márgenes */
+  margin: 3em 0 1em 0;}
+
+#button-container {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;}
+
+.button {
+/* Tipografía */
+  font-size: 1.5em;
+
+  /* Interactividad */
+  cursor: pointer;}
+
+.button-navigate {
+/* Tipografía */
+  font-size: 2em;}
+
+.button-biggest {
+/* Tipografía */
+  font-size: 3em;}
+
+#cover {
+/* Dimensiones */
+  width: 100%;}
+
+#playlist-title {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  flex-direction: row;
+  justify-content: center;
+
+  /* Márgenes */
+  margin: 0em 0em 4em 0em;}
+
+#song-name {
+/* Tipografía */
+  font-size: 1.5em;
+  font-weight: bolder;}
+
+.light-color {
+/* Colores y efectos */
+  color: rgb(139, 153, 156);}
+
+#progress-bar {
+/* Dimensiones */
+  height: 3px;
+  width: 100%;
+
+  /* Bordes */
+  border-radius: 15px;
+
+  /* Fondos */
+  background-color: rgb(139, 153, 156);
+
+  /* Interactividad */
+  cursor: pointer;}
+
+#current-progress {
+/* Dimensiones */
+  height: inherit;
+  width: var(--progress);
+
+  /* Fondos */
+  background-color: white;
+
+  /* Otras propiedades */
+  --progress: 0%;}
+
+.button-active {
+/* Colores y efectos */
+  color: rgb(132, 166, 132);}
+
+#time-box {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  flex-direction: row;
+  justify-content: space-between;
+
+  /* Márgenes */
+  margin-top: 0.5em;
+
+  /* Tipografía */
+  font-size: smaller;}
+
+
+  .music-container{
+    width:100%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+  
+    
+  }
+
+     @media screen and (min-width: 300px) {
+
+      .music-container{
+        max-width: 300px;
+      }
+
+    }
+
+       @media screen and (min-width: 640px) {
+
+      .music-container{
+        max-width: 640px;
+      }
+  
+   
+    }
+
+       @media screen and (min-width: 768px) {
+
+      .music-container{
+        max-width: 768px;
+      }
+   
+    }
+
+       @media screen and (min-width: 1024px) {
+
+      .music-container{
+        max-width: 1024px;
+      }
+   
+    }
+
+
+       @media screen and (min-width: 1280px) {
+
+      .music-container{
+        max-width: 1280px;
+      }
+   
+    }
+
+
+       @media screen and (min-width: 1536px) {
+
+      .music-container{
+        max-width: 1536px;
+      }
+   
+    }
